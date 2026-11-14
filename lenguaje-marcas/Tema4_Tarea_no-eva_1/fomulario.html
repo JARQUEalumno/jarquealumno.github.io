@@ -1,31 +1,109 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Mi Formulario</title>
 </head>
+
 <body>
-    <h2>Este es el primer formulario</h2>
-<table>
-   <
-    <form action ="http://ncoge.com/phps/formulario.php" method = "post">
-    
-        <fielset>
-            <legend>Datos Personales:</legend><br>
-            <label for="nombre">Nombre:&nbsp;</label> <input type="text" id="nombre" name="nombre" value="José Luis" /><br><br>
-            <label for="apellidos">Apellidos:&nbsp;</label> <input type=""text" id="apellidos" name="apellidos" value=""/><br><br>
-            <label for="correo">Correo electrónico:&nbsp;</label> <input text="correo" id="correo" name="correo" value=""/><br><br>
-            <label for="hobbies">Hobbies:&nbsp;</label> <input text="hobbies" size="300" hobbies" name="hobbies" value=""/><br><br>
-        </fielset>
+    <h1>Mi formulario</h1>
+    <form id="presentacion" action="http://ncoge.com/phps/formulario.php" method="post">
+        <table width="100%">
+        <tr>
+            <td valign="top">               
+            <fieldset>
+            <legend>Datos personales</legend>
+                <p>
+                <label for="name">Nombre: </label>
+                <input type="text" name="nombre" value="José Luis"><br>
+                <label for="apellidos">Apellidos: </label>
+                <input type="text" name="apellidos" value="Jarque"><br>
+                <label for="correo">Correo: </label>
+                <input type="text" name="correo" value="josjarace@alu.edu.gva.es"><br>
+                <label for="hobbies">Hobbies: </label>
+                <textarea id="hobbies" name="hobbies" cols="25" rows="3">Mis Hobbies !!!</textarea>
+                </p>
+            </fieldset>
+            </td>
+            <td>
+            <fieldset>
+            <legend>Idiomas</legend>
+                <p>Puntúa tu nivel de idomas de 1 a 5:</p>
 
+                <p>
+                <label for="text">Inglés:</label>
+                1<input type="radio" name="selectorIngles" value="1" checked="checked">
+                2<input type="radio" name="selectorIngles" value="2">
+                3<input type="radio" name="selectorIngles" value="3">
+                4<input type="radio" name="selectorIngles" value="4">
+                5<input type="radio" name="selectorIngles" value="5">
+                </p>
 
+                <p>
+                <label for="text">Francés:</label>
+                1<input type="radio" name="selectorFrances" value="1" checked="checked">
+                2<input type="radio" name="selectorFrances" value="2">
+                3<input type="radio" name="selectorFrances" value="3">
+                4<input type="radio" name="selectorFrances" value="4">
+                5<input type="radio" name="selectorFrances" value="5">
+                </p>
 
+                <p>
+                <label for="text">Aleman:</label>
+                1<input type="radio" name="selectorAleman" value="1" checked="checked">
+                2<input type="radio" name="selectorAleman" value="2">
+                3<input type="radio" name="selectorAleman" value="3">
+                4<input type="radio" name="selectorAleman" value="4">
+                5<input type="radio" name="selectorAleman" value="5">
+                </p>
+            </fieldset>
 
-</form>
+                    <fieldset>
+                        <legend>Domino los siguientes programas:</legend>
+                        <table width="100%" align="center">
+                            <tr align="center">
+                                <td>
+                                    <label for="text">Writer</label>
+                                    <input type="checkbox" name="writer" checked="checked"><br>
 
+                                    <label for="text">Calc</label>
+                                    <input type="checkbox" name="Calc">
+                                </td>
 
-</table>
+                                <td>
+                                    <label for="text">Base</label>
+                                    <input type="checkbox" name="base" checked="checked"><br>
+
+                                    <label for="text">Impress</label>
+                                    <input type="checkbox" name="inpress">
+                                </td>
+                            </tr>
+                        </table>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Trabajo con el siguiente sistema operativo:</legend>
+                        <label for="operativesistem"></label>
+                        <select name="operativesistem" id="operativesistem">
+                            <option value="linux">Linux</option>
+                            <option value="windows">Windows</option>
+                            <option value="macos">MacOs</option>
+                        </select>
+
+                    </fieldset>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input  type="reset" name="enviar" value="Reiniciar" />
+                    <input width="50px" name="Enviar2" type="image" src="https://static.vecteezy.com/system/resources/previews/010/526/124/original/send-letter-icon-white-arrow-business-concept-flat-style-illustration-for-design-web-infographic-vector.jpg" value="Enviar" />
+                </td>
+            </tr>
+        </table>
+    </form>
 
 </body>
+
 </html>
