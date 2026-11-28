@@ -1,0 +1,40 @@
+body {
+    text-align: center;
+   background: url(../images/fondo.jpg);
+   background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: top center;
+
+}
+h1 {
+    background-color: grey;
+    color: white;
+    border-left-width: 10px;
+    border-left-style: solid;
+    border-left-color: red;
+}
+
+img {
+border: 10px black solid;
+border-radius: 10px;
+box-shadow: 5px 5px 5px grey;
+height: 350px;
+width:350px ;
+
+}
+
+ul {
+    text-align: center;
+ /*   border: 5px solid white;  */
+    align-items: center;
+list-style-type: none;
+}
+
+li {
+    align-items: center;
+    align-self: center;
+
+    border: 3px solid black;
+display: inline;
+}
+

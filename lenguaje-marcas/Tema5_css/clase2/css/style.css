@@ -1,0 +1,25 @@
+* {
+    margin: 0px;
+}
+
+h1, h2, h3  {
+    color:blue;
+    font-size: 30px;
+}
+
+
+li {
+    color: green;
+}
+
+div p{
+    color: orange;
+}
+
+p .especial {
+    color:violet;
+}
+
+#aviso, #aviso2{
+    background-color: black;
+}

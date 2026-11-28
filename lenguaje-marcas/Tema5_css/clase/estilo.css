@@ -1,0 +1,20 @@
+.par{
+   color: red
+}
+.impar{
+  color: blue
+}
+
+#menu{
+  text-align: center
+}
+ul {
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+}
+li {
+  display: inline
+}
+h1 {
+  text-align: center
+}

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comparación entre Frameworks de CSS</title>
+  <style>
+
+    /* Aplica estas reglas a todos los elementos */
+* {
+  box-sizing: border-box; /* Incluye padding y borde dentro del ancho y alto total del elemento */
+}
+
+body {
+  font-family: Arial, sans-serif; /* Usa la fuente Arial o una sans-serif alternativa */
+  margin: 0; /* Elimina los márgenes externos predeterminados */
+  padding: 20px; /* Añade un espacio interno de 20px alrededor del contenido */
+}
+
+h2 {
+  text-align: center; /* Centra horizontalmente el texto de los títulos h2 */
+}
+
+table {
+  border-collapse: collapse; /* Une los bordes de las celdas para evitar dobles líneas */
+  width: 100%; /* Hace que la tabla ocupe todo el ancho disponible */
+}
+
+th,
+td {
+  border: 1px solid #ddd; /* Añade un borde gris claro a cada celda */
+  padding: 10px; /* Añade espacio interno de 10px dentro de cada celda */
+  text-align: center; /* Centra horizontalmente el contenido de las celdas */
+}
+
+th {
+  background-color: #f2f2f2; /* Aplica un color gris claro al fondo de las cabeceras */
+}
+
+img {
+  max-width: 100%; /* Impide que la imagen supere el ancho de su contenedor */
+  height: auto; /* Mantiene la proporción original de la imagen */
+}
+
+/* Reglas que se activan solo en pantallas de 768px o menos */
+@media screen and (max-width: 768px) {
+
+  table,
+  thead,
+  tbody,
+  th,
+  td,
+  tr {
+    display: block; /* Convierte los elementos de tabla en bloques para diseño móvil */
+  }
+
+  thead tr {
+    position: absolute; /* Saca visualmente la fila de cabecera del flujo normal */
+    top: -9999px; /* La mueve muy arriba para ocultarla */
+    left: -9999px; /* La mueve muy a la izquierda para ocultarla */
+  }
+
+  tr {
+    margin-bottom: 20px; /* Deja espacio entre cada fila convertida en "tarjeta" */
+  }
+
+  td {
+    position: relative; /* Permite posicionar elementos internos respecto a la celda */
+    padding-left: 50%; /* Reserva espacio a la izquierda para mostrar la etiqueta */
+    border: none; /* Elimina todos los bordes */
+    border-bottom: 1px solid #eee; /* Añade solo una línea inferior tenue */
+  }
+
+  td:before {
+    position: absolute; /* Posiciona la etiqueta dentro de la celda */
+    top: 6px; /* Separa la etiqueta 6px desde arriba */
+    left: 6px; /* Separa la etiqueta 6px desde la izquierda */
+    width: 45%; /* La etiqueta ocupa el 45% del ancho de la celda */
+    padding-right: 10px; /* Añade espacio entre etiqueta y contenido */
+    white-space: nowrap; /* Evita que el texto de la etiqueta salte de línea */
+    content: attr(data-label); /* Muestra el valor del atributo data-label */
+    font-weight: bold; /* Resalta la etiqueta en negrita */
+  }
+
+  td:nth-of-type(1):before {
+    content: "Framework"; /* Etiqueta para la primera columna */
+  }
+
+  td:nth-of-type(2):before {
+    content: "Ventajas"; /* Etiqueta para la segunda columna */
+  }
+
+  td:nth-of-type(3):before {
+    content: "Inconvenientes"; /* Etiqueta para la tercera columna */
+  }
+
+  td:nth-of-type(4):before {
+    content: "Dirección"; /* Etiqueta para la cuarta columna */
+  }
+
+  td:nth-of-type(5):before {
+    content: "Precios"; /* Etiqueta para la quinta columna */
+  }
+}
+  </style>
+</head>
+<body>
+  <div>
+    <h2>Comparación entre Frameworks de CSS</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Framework</th>
+          <th>Ventajas</th>
+          <th>Inconvenientes</th>
+          <th>Dirección para obtenerlos</th>
+          <th>Precios o condiciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Framework"><img src="images/bootstrap.png" alt="Bootstrap"></td>
+          <td data-label="Ventajas">
+            <ul>
+              <li>Amplia documentación y comunidad</li>
+              <li>Facilita el diseño responsivo</li>
+              <li>Gran cantidad de componentes prediseñados</li>
+            </ul>
+          </td>
+          <td data-label="Inconvenientes">
+            <ul>
+              <li>Puedes terminar con un diseño similar a otros sitios</li>
+              <li>Puede ser pesado si no se optimiza</li>
+            </ul>
+          </td>
+          <td data-label="Dirección"><a href="https://getbootstrap.com">getbootstrap.com</a></td>
+          <td data-label="Precios">Gratis</td>
+        </tr>
+        <tr>
+          <td data-label="Framework"><img src="images/foundation.png" alt="Foundation"></td>
+          <td data-label="Ventajas">
+            <ul>
+              <li>Flexibilidad y personalización</li>
+              <li>Soporte avanzado de accesibilidad</li>
+              <li>Sistema de rejillas avanzado</li>
+            </ul>
+          </td>
+          <td data-label="Inconvenientes">
+            <ul>
+              <li>Curva de aprendizaje más pronunciada</li>
+              <li>Menos popular que Bootstrap</li>
+            </ul>
+          </td>
+          <td data-label="Dirección"><a href="https://get.foundation">get.foundation</a></td>
+          <td data-label="Precios">Gratis</td>
+        </tr>
+        <tr>
+          <td data-label="Framework"><img src="images/bulma.png" alt="Bulma"></td>
+          <td data-label="Ventajas">
+            <ul>
+              <li>Sintaxis clara y sencilla</li>
+              <li>Diseño moderno por defecto</li>
+              <li>Basado en Flexbox</li>
+            </ul>
+          </td>
+          <td data-label="Inconvenientes">
+            <ul>
+              <li>Menos componentes que otros frameworks</li>
+              <li>Personalización limitada sin SASS/SCSS</li>
+            </ul>
+          </td>
+          <td data-label="Dirección"><a href="https://bulma.io">bulma.io</a></td>
+          <td data-label="Precios">Gratis</td>
+        </tr>
+        <tr>
+          <td data-label="Framework"><img src="images/tailwind.png" alt="Tailwind CSS"></td>
+          <td data-label="Ventajas">
+            <ul>
+              <li>Altamente personalizable</li>
+              <li>Mejora el rendimiento del diseño</li>
+              <li>Facilita la creación de diseños únicos</li>
+            </ul>
+          </td>
+          <td data-label="Inconvenientes">
+            <ul>
+              <li>Curva de aprendizaje inicial</li>
+              <li>Puedes terminar con clases muy largas</li>
+            </ul>
+          </td>
+          <td data-label="Dirección"><a href="https://tailwindcss.com">tailwindcss.com</a></td>
+          <td data-label="Precios">Gratis</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
