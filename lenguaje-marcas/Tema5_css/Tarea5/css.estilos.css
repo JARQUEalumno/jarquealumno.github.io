@@ -1,0 +1,91 @@
+body {
+text-align: center;
+background: url(./images/fondo.webp);
+background-repeat: round;
+background-color: black;
+color:red
+
+}
+
+
+h1 {
+    color:blanchedalmond;
+    background-color:saddlebrown;
+    border-right-width: 3em;
+    border-right-style:double;
+    border-top-color: aqua;
+    border-left-width: 30px;
+    border-left-style: solid;
+    border-left-color: red;
+
+
+}
+
+
+h2{
+    color:rgb(69, 52, 203);
+    text-decoration-line: underline;
+
+}
+
+div{
+
+    position: relative;
+    display: inline;
+}
+
+.habitacion{
+    width: 100%;
+
+    display: block;
+}
+
+.batcat{
+    width: 15%;
+    position: absolute;
+    top: 26%;
+    left: 45%;
+}
+
+.simba{
+    width: 15%;
+    position: absolute;
+    top: 46%;
+    left: 80%;
+}
+
+.mordisquitos{
+    width: 15%;
+    position: absolute;
+    top: 40%;
+    left: -50%;
+}
+
+.peludito{
+    width: 35%;
+    position: absolute;
+    top: 40%;
+   
+}
+
+
+.zoiberg{
+    width: 30%;
+    position: absolute;
+    top: 16%;
+    left: -72%;
+}
+
+
+
+ul{
+    font-size: 2em;
+list-style-type: none;
+}
+
+
+li{
+   
+    display: inline;
+    border: 2px solid white;
+}
