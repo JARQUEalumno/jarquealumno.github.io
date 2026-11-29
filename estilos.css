@@ -1,0 +1,16 @@
+h1 {
+    font-size: 5em;
+}
+
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: blue;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 2em;
+    font-weight: bold;
+    box-shadow: 2px 4px 8px black;
+}
