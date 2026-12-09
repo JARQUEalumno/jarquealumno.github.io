@@ -1,0 +1,53 @@
+*{
+ 
+    color: black;
+    margin: 20px;
+   
+
+    
+}
+
+h1{
+    text-align: center;
+    border-radius: 5px;
+    border: black solid 5px;
+}
+
+
+table{
+border: 1;
+box-shadow: 5px 5px 5px grey;
+text-align: center;
+}
+
+img {
+    width: 300px;
+    text-align: center;
+}
+
+a {
+    color: yellow;
+    
+}
+
+li {
+    background-color: red;
+    border-left-color: aqua;
+    border-left-width: 3em;
+display: inline;
+
+}
+
+
+.probando {
+    color: forestgreen;
+}
+
+body{
+    
+    background: url(../Tarea5/images/peludito.webp);
+background-position: center;
+background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}

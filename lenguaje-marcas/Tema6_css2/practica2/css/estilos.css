@@ -1,0 +1,147 @@
+*{
+  margin: 0px auto;
+}
+:root {
+  --color-background: rgb(227, 243, 252);;
+  --color-header: #C3C3E5;
+  --color-parrafo: #C3C3E5;
+  --color-menu: #000000;
+  --color-footer: #443266;
+  --color-text: #000;
+  --color-text-hover: gray;
+  --color-text-footer-hover: red;
+}
+
+body {
+    background-color: var(--color-background);
+    padding: 30px;
+}
+
+h1 {
+text-align: center;
+border-bottom:5px #000 solid;
+}
+
+img {
+  margin-top: 15px;
+  border: 5px solid black;
+   
+
+}
+
+ul {
+
+}
+
+li {
+
+}
+
+p {
+  padding: 10px;
+  text-align: justify;
+  border: 5px dashed black;
+ 
+}
+
+#header {
+  
+}
+
+#content{
+display: grid;
+  grid-template-columns: 1fr auto;
+  
+}
+
+#text {
+  grid-column: 1 / 3;
+    grid-row: 2;
+}
+
+#text p {
+
+background-color: rgb(107, 187, 244);
+box-shadow: 5px 5px 5px pink;
+text-indent:40px;
+width: 90%;
+padding: 10px;
+margin: 10px;
+}
+
+#text p:first-child {
+border-top-left-radius: 30px;
+border-top-right-radius: 30px;
+background-image: url(/images/fondoParrafo.png);
+background-repeat: repeat;
+}
+
+#text p:last-child {
+border-bottom-left-radius: 30px;
+border-bottom-right-radius: 30px;
+}
+
+#menu {
+text-align: center;
+}
+
+#menu a{
+text-decoration: none;
+
+}
+
+
+#menu li{
+display: inline;
+border-left: 5px red solid;
+padding-left: 2px;
+
+}
+
+#menu li a:hover{
+color: red;
+text-decoration: underline;
+}
+
+#footer{
+margin-top: 40px;
+border-top: 5px solid black;
+padding: 5px;
+background-color: rgb(34, 34, 101);
+color: white;
+text-align: center;
+}
+
+#footer a{
+text-decoration: none;
+color: white;
+}
+
+#footer a:hover{
+color: red;
+text-decoration: underline;
+}
+
+#image {
+  margin-right: 60px;
+grid-column: 2;
+grid-row: 1;
+
+}
+
+@media all and (max-width: 500px) {
+
+  img{
+    border: 5px solid red;
+    width: 90%;
+    display: block;
+    margin: auto;
+  }
+
+
+  #image{
+    margin: 0;
+    text-align: center;
+  }
+
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./estilos.css">
+  
+  <style>
+    table,
+    td,
+    th {
+      border: 2px solid black;
+    }
+  </style>
+  <title>PROTECTORA AMIGOS FELINOS</title>
+</head>
+
+<body>
+  <h1 style="color: blue; text-align: center">Encuentra a tu compañero ideal</h1>
+  <p>Nuestra sociación ayuda a gatos abandonados a encontrar una familia</p>
+
+  <img src="./images/gato.jpg" alt="Gato en adopción">
+  <hr>
+  <div>
+    <ol>
+      <li> <a href="./adopcion.md">Información sobre la adopción</a></li>
+      <li><a href="https://www.google.com">Buscar más Información</a></li>
+    </ol>
+  </div>
+  <hr>
+  <table>
+    <tr>
+      <th>Nombre</th>
+      <th>Edad</th>
+      <th>Adoptado</th>
+    </tr>
+    <tr>
+      <td>Luna</td>
+      <td>2</td>
+      <td>Sí</td>
+    </tr>
+    <tr>
+      <td>Simba</td>
+      <td>1</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Nala</td>
+      <td>3</td>
+      <td>Sí</td>
+    </tr>
+  </table>
+
+  <div>
+    <h1 class="probando">esto sería el título</h1>
+
+    <h2>esto un subtitulo</h2>
+
+    <p>esto un párrafo, el cual tiene una <b>palabra</b> y otra <i>cursiva</i>. Aunque no entiendo bien porque ese
+      espacio entre las letras.
+    </p>
+
+    <a href="https://www.google.com" target="_blank"><img src="/Tarea5/images/zoiberg.webp" style="max-width:120px; min-width:80px;">
+    </a>
+  </div>
+
+
+  <form action="#" method="post">
+
+
+    <table>
+
+      <tr>
+        <td>
+          <fieldset>
+
+            <legend>Datos Personales</legend>
+            <label for="nombre">Nombre</label> <input type="text" name="nombre" id="nombre"><br><br>
+            <label for="email">E-mail</label> <input type="email" name="correo" id="email"><br><br>
+            <label for="sexo">Sexo </label> <br> <input type="radio" name="hombre" id="sexo">Hombre<br>
+            <input type="radio" name="hombre" id="sexo">Mujer <br>
+
+          </fieldset>
+        </td>
+        <td>
+          <fieldset>
+            <legend>Intereses</legend>
+            <p><input type="checkbox" name="interes" id="cachorros">Cachorros <input type="checkbox" name="interes"
+                id="Adultos">Adultos <input type="checkbox" name="interes" id="Mayores">Mayores</p>
+
+            <p>Selecciona Provincia<br>
+              <select name="povincia" id="provincia">
+                <option value="Alicante">Alicante</option>
+                <option value="Valencia">Valencia</option>
+                <option value="Castellon">Castellón</option>
+              </select>
+
+            </p>
+
+          </fieldset>
+
+        </td>
+      </tr>
+    </table>
+
+    <fieldset>
+      <legend>Mis intenciones</legend>
+      <textarea rows=10 cols=100 maxlength="500">
+</textarea>
+    </fieldset>
+
+
+    <p><input type="submit" name="submit" value="Envíar el formulario"> <input type="reset" name="reset"
+        value="Borrar el formulario"></p>
+
+
+
+
+
+
+
+
+
+  </form>
+
+
+
+</body>
+
+</html>

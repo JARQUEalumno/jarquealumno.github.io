@@ -1,0 +1,17 @@
+protectora:
+  nombre: Amiga de los animales
+  ciudad: Valencia
+  
+información:
+  - Gato1:
+  nombre: Luna
+  edad: 2
+  adoptado: true
+  - Gato2:
+  nombre: Simba
+  edad: 1
+  adoptado: false
+  - Gato3:
+  nombre: Nala
+  edad: 3
+  adoptado: true
