@@ -1,0 +1,87 @@
+
+
+.fondo{
+    position:fixed;
+    width: 350px;
+    height: 350px;
+    bottom: 5px;
+    right: 5px;
+    z-index: -1;
+}
+
+
+.arriba {
+position: fixed;
+bottom: 30px;
+right: 30px;
+}
+
+.arriba img{
+width: 30px;
+height: 30px;
+}
+
+
+h2{
+    
+    border-top: black 5px solid;
+}
+
+.acta {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+}
+
+.acta a{
+padding: 10px;
+ background-color: aqua;
+    border: 3px solid black;
+    margin: 3px;
+    border-radius: 5px;
+    box-shadow: -5px -5px 5px pink;
+    text-decoration: none;
+
+}
+
+a:hover{
+    text-decoration: underline;
+    color: red;
+        border: dashed blue 5px;
+    background-color: yellow;
+}
+
+.asistencia {
+    display: flex;
+}
+
+.asistencia li {
+    display: inline-block;
+margin:px 1rem;
+ border: 2px blue solid;
+ width: 25px;
+ height: 25px;
+ text-align: center;
+ padding-top: 3px;
+}
+
+.orden ol {
+    width: 20em;
+   border-radius: 32px;
+   box-shadow: 20px -20px -20px yellow;
+   border: 3px green solid;
+}
+
+.texto ol {
+    color: midnightblue;
+    background-color: aqua;
+}
+
+.acuerdos ul {
+    display: grid;
+    grid-column: 1fr;
+    justify-items: center;
+    text-decoration: none;
+    text-align: center;
+    color:blueviolet;
+}

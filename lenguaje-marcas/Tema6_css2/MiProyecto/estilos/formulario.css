@@ -1,0 +1,23 @@
+body{
+    background-color: grey;
+}
+
+
+.motivo {
+    font-style:italic;
+    width: 1px;
+    margin: 10px;
+    background-color: aqua;
+}
+
+.descripcion {
+    border: dashed;
+    margin: 10px;
+    width: 1px;
+background-image: url(/images/login.jpg);
+}
+
+.boton {
+    display:flex;
+    justify-self: center;
+}

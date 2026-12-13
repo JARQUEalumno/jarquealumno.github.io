@@ -1,0 +1,58 @@
+*{
+    margin: 10px;
+    padding: 5px;
+}
+
+body{
+    background-color: black;
+}
+
+h1{
+    border: 3px;
+    border-bottom: 5px solid red;
+    color: white;
+}
+
+.div1{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+}
+
+
+.div2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+}
+
+
+a{
+    padding: 10px;
+    border-radius: 15px;
+    background-color: yellow;
+    width: 150px;
+    height: auto;
+}
+
+
+a:hover {
+    border: 5px solid red;
+}
+
+img {
+    position: fixed;
+    bottom: 25px;
+    left: 42%;
+    right: 42%;
+    
+    width: 150px;
+    height: 150px;
+    transition: 1s;
+}
+
+img:hover{
+    transform: rotateX(360deg);
+}

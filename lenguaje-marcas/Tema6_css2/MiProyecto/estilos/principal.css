@@ -1,0 +1,36 @@
+body{
+background-color: black;
+}
+
+div{
+    margin: auto;
+    display: block;
+
+background-image: url(../images/login.jpg);
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+width: 300px;
+height: 300px;
+
+}
+
+form{
+    display: flex;
+    justify-content: center;  
+    
+}
+
+input{
+    display: block;
+}
+
+
+fieldset {
+    width: 180px;
+    padding: 20px;
+}
+
+.boton{
+    margin-top: 10px;
+}

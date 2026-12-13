@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/estilos/formulario.css">
+    <title>My Community Administrator</title>
+</head>
+<body>
+     <p id="inicio"><a class="volver" href="./areapersonal.html">Regresar al área personal</a></p>
+  
+ 
+    <h3>Cumplimenta el formulario</h3>
+
+    <form action="#">
+
+<fieldset class="motivo">
+    <legend>Motivo de comunicación</legend>
+    <select name="comunicacion" id="comunicacion">
+<option value="none"></option>
+        <option value="desperfecto">Informar de un desperfecto</option>
+<option value="chivarse">Conflicto vecinal</option>
+<option value="tema">Inserción en el orden del día</option>
+<option value="otro">Otro</option>
+
+    </select>
+</fieldset>
+
+<fieldset class="descripcion">
+<legend>Descripción</legend>
+<label for="name">Defina el problema: </label>
+<input type="radio" id="grave">Leve <input type="radio" id="grave">Moderado <input type="radio" id="grave">Grave <input type="radio" id="grave">Muy grave <br>
+<label for="datos">Marque todas las casillas necesarias:</label><br>
+<input type="checkbox"> Solicita anonimato <input type="checkbox"> Ha visto al causante <input type="checkbox"> Es muy molesto<br>
+<input type="checkbox"> Siente miedo <input type="checkbox"> Abierto a acuerdo <input type="checkbox"> Solicita indemnización<br>
+<textarea name="libre" id="libre" cols="60" rows="7" maxlength="420">Describa lo ocurrido</textarea> <br>
+
+<input class="boton" type="submit" value="Enviar al Administrator">
+
+
+
+</fieldset>
+
+
+
+
+
+
+
+    </form>
+</body>
+</html>
