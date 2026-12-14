@@ -1,0 +1,45 @@
+.fondo{
+    position:fixed;
+    width: 350px;
+    height: 350px;
+    bottom: 5px;
+    right: 5px;
+    z-index: -1;
+
+}
+
+.contenedor{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+h3{
+    text-decoration: underline;
+}
+.propietario{
+    text-align: center;
+    color: blue;
+    border: 2px dashed yellow;
+    background-color: grey;
+}
+
+.vivienda{
+    border: 1px solid black;
+    padding: 15px;
+    width: 200px;
+}
+
+.pagado{
+    color: green;
+    font-weight: bold;
+}
+
+.pendiente{
+    color: red;
+    font-weight: bold;
+}
+
+button{
+    margin-top: 10px;
+}

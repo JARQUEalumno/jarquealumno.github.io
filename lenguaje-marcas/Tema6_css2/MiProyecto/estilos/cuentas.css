@@ -1,0 +1,43 @@
+.fondo{
+    position:fixed;
+    width: 350px;
+    height: 350px;
+    bottom: 5px;
+    right: 5px;
+    z-index: -1;
+
+}
+
+
+ div{
+    display:block;
+    margin-left: 25px;
+    padding: 10px;
+    
+ }
+table{
+    text-align: center;
+    border: 3px solid red;
+}
+
+th, td{
+        border: 1px solid antiquewhite;
+        width: 100px;
+        height: 25px;
+        padding: 5px;
+    }
+
+    th{
+        background-color: grey;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    td{
+        background-color: white;
+    }
+
+.negativo{
+    color: red;
+
+}
