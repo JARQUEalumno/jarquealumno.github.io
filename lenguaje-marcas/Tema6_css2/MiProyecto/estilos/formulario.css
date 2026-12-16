@@ -1,7 +1,16 @@
 body{
-    background-color: grey;
+    background-color: lightblue;
 }
 
+.fondo{
+    position:fixed;
+    width: 350px;
+    height: 350px;
+    bottom: 5px;
+    right: 5px;
+    z-index: -1;
+
+}
 
 .motivo {
     font-style:italic;
@@ -14,10 +23,13 @@ body{
     border: dashed;
     margin: 10px;
     width: 1px;
-background-image: url(/lenguaje-marcas/Tema6_css2/MiProyecto/images/login.jpg);
+    background-image: url(images/login.jpg);
 }
 
 .boton {
     display:flex;
     justify-self: center;
 }
+  div {
+     background-image: url(images/login.jpg);
+  }
