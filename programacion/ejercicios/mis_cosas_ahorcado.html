@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#12172a">
+    <title>Ahorcado de José Luis</title>
+    <style>
+        :root {
+            color-scheme: dark;
+            font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+            background: #101629;
+            color: #f7f8ff
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            min-height: 100dvh;
+            background: radial-gradient(circle at top, #263b65 0, #101629 65%)
+        }
+
+        main {
+            max-width: 580px;
+            margin: auto;
+            padding: 22px 15px 35px
+        }
+
+        .top {
+            text-align: center
+        }
+
+        .eyebrow {
+            color: #92e8d2;
+            font-weight: 800;
+            letter-spacing: .17em;
+            font-size: .73rem
+        }
+
+        h1 {
+            font-size: clamp(2rem, 9vw, 3rem);
+            margin: 4px 0
+        }
+
+        p {
+            color: #b9c5dc
+        }
+
+        section {
+            background: #1b2540;
+            border: 1px solid #364566;
+            border-radius: 22px;
+            padding: 19px;
+            margin-top: 18px;
+            box-shadow: 0 15px 32px #070c1c55
+        }
+
+        .hidden {
+            display: none !important
+        }
+
+        .buttons {
+            display: grid;
+            gap: 12px
+        }
+
+        .btn {
+            font: inherit;
+            font-weight: 800;
+            border: 0;
+            border-radius: 13px;
+            padding: 15px 12px;
+            cursor: pointer;
+            background: #54e0b8;
+            color: #092b2a
+        }
+
+        .btn.secondary {
+            background: #354463;
+            color: white
+        }
+
+        .btn:focus-visible,
+        .key:focus-visible,
+        input:focus-visible {
+            outline: 3px solid #ffe185;
+            outline-offset: 2px
+        }
+
+        .small {
+            font-size: .88rem
+        }
+
+        .gamehead {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            align-items: center
+        }
+
+        .badge {
+            background: #304466;
+            padding: 8px 12px;
+            border-radius: 30px;
+            color: #e7f3ff;
+            font-weight: 800
+        }
+
+        .art {
+            display: block;
+            width: 100%;
+            max-width: 260px;
+            height: 210px;
+            margin: 0 auto
+        }
+
+        .base {
+            stroke: #8090b4;
+            stroke-width: 7;
+            stroke-linecap: round;
+            fill: none
+        }
+
+        .part {
+            stroke: #ffe39b;
+            stroke-width: 6;
+            stroke-linecap: round;
+            fill: none;
+            opacity: 0;
+            transition: opacity .2s
+        }
+
+        .part.visible {
+            opacity: 1
+        }
+
+        .word {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            justify-content: center;
+            margin: 15px 0 20px
+        }
+
+        .tile {
+            width: clamp(24px, 7vw, 35px);
+            height: 43px;
+            border-bottom: 3px solid #65e3bf;
+            text-align: center;
+            font-size: 1.4rem;
+            font-weight: 850;
+            line-height: 40px
+        }
+
+        .keyboard {
+            display: grid;
+            grid-template-columns: repeat(7, minmax(0, 1fr));
+            gap: 7px
+        }
+
+        .key {
+            border: 1px solid #60749b;
+            border-radius: 10px;
+            background: #35486e;
+            color: white;
+            min-height: 44px;
+            font-weight: 800;
+            font-size: 1rem;
+            cursor: pointer
+        }
+
+        .key:disabled {
+            opacity: .38;
+            cursor: default
+        }
+
+        .key.hit {
+            background: #206f5a
+        }
+
+        .key.miss {
+            background: #733d51
+        }
+
+        .status {
+            text-align: center;
+            min-height: 42px;
+            font-weight: 700;
+            color: #f9e4a4
+        }
+
+        label {
+            display: block;
+            font-weight: 700;
+            margin: 10px 0
+        }
+
+        input {
+            width: 100%;
+            border: 1px solid #657597;
+            border-radius: 12px;
+            background: #101a31;
+            color: white;
+            padding: 14px;
+            font: inherit;
+            text-transform: uppercase
+        }
+
+        footer {
+            text-align: center;
+            color: #8796b5;
+            font-size: .78rem;
+            margin-top: 20px
+        }
+
+        .actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 14px
+        }
+
+        .actions .btn {
+            flex: 1
+        }
+
+        .note {
+            font-size: .9rem
+        }
+
+        svg {
+            overflow: visible
+        }
+
+        @media(max-width:360px) {
+            .keyboard {
+                gap: 5px
+            }
+
+            .key {
+                min-height: 40px
+            }
+
+            .tile {
+                width: 24px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <header class="top">
+            <div class="eyebrow">JUEGO DE PALABRAS</div>
+            <h1>🎯 El Ahorcado</h1>
+            <p>El juego de José Luis · Edición móvil</p>
+        </header>
+        <section id="menu">
+            <h2>¿Cómo quieres jugar?</h2>
+            <div class="buttons"><button class="btn" id="random" type="button">🎲 Palabra aleatoria</button><button
+                    class="btn secondary" id="custom" type="button">👥 Dos jugadores</button></div>
+            <p class="note">Tienes 5 oportunidades. Descubre la palabra antes de completar el dibujo.</p>
+        </section>
+        <section id="setup" class="hidden">
+            <h2>Escribe una palabra secreta</h2>
+            <p>El primer jugador la introduce y entrega el móvil al segundo.</p>
+            <form id="secretForm"><label for="secret">Palabra para adivinar</label><input id="secret" maxlength="30"
+                    autocomplete="off" spellcheck="false" placeholder="Ej.: ELEFANTE" required>
+                <p id="inputError" class="status" aria-live="polite"></p>
+                <div class="actions"><button class="btn" type="submit">Empezar partida</button><button
+                        class="btn secondary" id="cancel" type="button">Volver</button></div>
+            </form>
+        </section>
+        <section id="game" class="hidden">
+            <div class="gamehead"><strong id="mode">Palabra aleatoria</strong><span class="badge" id="lives">❤️ 5
+                    intentos</span></div><svg class="art" viewBox="0 0 260 220" role="img"
+                aria-label="Dibujo del ahorcado">
+                <path class="base" d="M35 201H187M77 200V22H165V47" />
+                <circle class="part" data-step="1" cx="165" cy="69" r="21" />
+                <path class="part" data-step="2" d="M165 91V143" />
+                <path class="part" data-step="3" d="M165 104L131 127M165 104L199 127" />
+                <path class="part" data-step="4" d="M165 143L138 181" />
+                <path class="part" data-step="5" d="M165 143L192 181" />
+            </svg>
+            <div class="word" id="word" aria-label="Palabra oculta"></div>
+            <p id="status" class="status" aria-live="polite">Elige una letra</p>
+            <div class="keyboard" id="keyboard" aria-label="Teclado de letras"></div>
+            <div class="actions"><button class="btn secondary" id="home" type="button">⌂ Menú</button><button
+                    class="btn" id="again" type="button">↻ Otra partida</button></div>
+        </section>
+        <footer>Creado a partir del juego Java de José Luis · Funciona sin conexión</footer>
+    </main>
+    <script>
+        (() => { 'use strict'; const words = ["ELEFANTE", "ORDENADOR", "VENTANA", "PROGRAMADOR", "MARIPOSA", "BICICLETA", "MONTAÑA", "CHOCOLATE", "UNIVERSIDAD", "GUITARRA", "DINOSAURIO", "BIBLIOTECA", "ASTRONAUTA", "CARRETERA", "HELICOPTERO", "ZANAHORIA", "MURCIELAGO", "CALENDARIO", "FOTOGRAFIA", "LABERINTO", "CANGURO", "PANTALLA", "TORMENTA", "ESMERALDA", "COCODRILO", "TECLADO", "AVENTURA", "HOSPITAL", "PLANETA", "CASTILLO", "ESCALERA", "PINGÜINO", "DESIERTO", "SEMÁFORO", "ALMOHADA", "RELOJ", "TIBURON", "JARDIN", "ESPEJO", "CASCADA", "NARANJA", "DRAGON", "CUADERNO", "ESTRELLA", "PRIMAVERA", "INVIERNO", "VERANO", "OTOÑO", "GIRASOL", "BALLENA", "RINOCERONTE", "HIPOPOTAMO", "ARDILLA", "CAMELLO", "SERPIENTE", "TORTUGA", "PANTERA", "LEOPARDO", "FLAMENCO", "ESCORPION", "ALGORITMO", "VARIABLE", "COMPILADOR", "SERVIDOR", "INTERNET", "PROCESADOR", "MEMORIA", "APLICACION", "SOFTWARE", "HARDWARE", "AEROPUERTO", "SUBMARINO", "FERROCARRIL", "AUTOMOVIL", "MOTOCICLETA", "PARACAIDAS", "VELERO", "TRANVIA", "COHETE", "TRACTOR", "FILOSOFIA", "MATEMATICAS", "GEOGRAFIA", "ARQUEOLOGIA", "PSICOLOGIA", "LITERATURA", "ARQUITECTURA", "MEDICINA", "ASTRONOMIA", "BIOLOGIA", "ROMPECABEZAS", "TRAMPOLIN", "CALABAZA", "MERMELADA", "CROQUETA", "HAMBURGUESA", "MACARRONES", "ESPAGUETIS", "ALCACHOFA", "BERENJENA"]; const alphabet = 'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ'; const $ = id => document.getElementById(id); let secret = '', used = new Set(), errors = 0, mode = 'random', finished = false; function show(id) { for (const name of ['menu', 'setup', 'game']) $(name).classList.toggle('hidden', name !== id) } function clean(s) { return s.trim().toLocaleUpperCase('es-ES').normalize('NFC') } function start(word, newMode) { secret = word; mode = newMode; used = new Set(); errors = 0; finished = false; $('mode').textContent = mode === 'random' ? '🎲 Palabra aleatoria' : '👥 Dos jugadores'; show('game'); render() } function newRandom() { start(words[Math.floor(Math.random() * words.length)], 'random') } function render() { const chars = [...secret]; $('word').replaceChildren(); for (const letter of chars) { const el = document.createElement('span'); el.className = 'tile'; el.textContent = used.has(letter) || finished && errors === 5 ? letter : ''; $('word').append(el) } $('lives').textContent = '❤️ ' + (5 - errors) + ' intentos'; document.querySelectorAll('.part').forEach(el => el.classList.toggle('visible', Number(el.dataset.step) <= errors)); $('keyboard').replaceChildren(); for (const letter of alphabet) { const key = document.createElement('button'); key.type = 'button'; key.className = 'key'; key.textContent = letter; key.setAttribute('aria-label', 'Letra ' + letter); key.disabled = used.has(letter) || finished; if (used.has(letter)) key.classList.add(secret.includes(letter) ? 'hit' : 'miss'); key.addEventListener('click', () => guess(letter)); $('keyboard').append(key) } } function guess(letter) { if (finished || used.has(letter)) return; used.add(letter); if (!secret.includes(letter)) errors++; const won = [...secret].every(c => used.has(c)); if (won || errors >= 5) { finished = true; $('status').textContent = won ? '🏆 ¡Enhorabuena! Has acertado: ' + secret : '💔 Sin oportunidades. Era: ' + secret } else { $('status').textContent = secret.includes(letter) ? '✅ ¡Bien! La letra ' + letter + ' está en la palabra.' : '❌ La letra ' + letter + ' no aparece.' } render() } $('random').addEventListener('click', newRandom); $('custom').addEventListener('click', () => { show('setup'); $('secret').value = ''; $('inputError').textContent = '' }); $('cancel').addEventListener('click', () => show('menu')); $('home').addEventListener('click', () => show('menu')); $('again').addEventListener('click', () => { if (mode === 'random') newRandom(); else { show('setup'); $('secret').value = ''; $('inputError').textContent = '' } }); $('secretForm').addEventListener('submit', e => { e.preventDefault(); const w = clean($('secret').value); if (!/^[A-ZÁÉÍÓÚÜÑ]+$/u.test(w)) { $('inputError').textContent = 'Escribe una sola palabra, usando únicamente letras.'; return } if (w.length > 30) { $('inputError').textContent = 'Máximo 30 letras.'; return } $('inputError').textContent = ''; start(w, 'custom') }); })();
+    </script>
+</body>
+
+</html>
